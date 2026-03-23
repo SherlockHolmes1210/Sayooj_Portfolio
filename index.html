@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sherlock — Full-Stack Developer. Building fast, beautiful, and scalable web experiences." />
+  <meta name="author" content="SherlockHolmes1210" />
+  <title>Sayooj | Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=JetBrains+Mono:wght@300;400;600&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet" />
+
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="cursor"></div>
+  <div id="cursor-ring"></div>
+
+
+  <div id="particles"></div>
+
+
+  <nav id="navbar">
+    <a href="#" class="nav-logo">S.<span>Holmes</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#hire">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+ 
+
+  <section id="hero">
+    <div class="hero-bg-lines">
+      <svg viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0"    y1="200" x2="1200" y2="200" stroke="white" stroke-width="0.5"/>
+        <line x1="0"    y1="400" x2="1200" y2="400" stroke="white" stroke-width="0.5"/>
+        <line x1="0"    y1="600" x2="1200" y2="600" stroke="white" stroke-width="0.5"/>
+        <line x1="200"  y1="0"   x2="200"  y2="800" stroke="white" stroke-width="0.5"/>
+        <line x1="600"  y1="0"   x2="600"  y2="800" stroke="white" stroke-width="0.5"/>
+        <line x1="1000" y1="0"   x2="1000" y2="800" stroke="white" stroke-width="0.5"/>
+      </svg>
+    </div>
+
+    <div class="hero-left">
+      <p class="hero-eyebrow">⬡ Available for freelance work</p>
+      <h1 class="hero-name">
+        Full-Stack
+        <span class="highlight">Developer.</span>
+      </h1>
+      <p class="hero-title">&lt; Building digital experiences that matter /&gt;</p>
+      <p class="hero-desc">
+        I'm Sayooj — a full-stack web developer who crafts elegant,
+        high-performance websites and web applications. I turn complex problems
+        into beautiful, intuitive solutions.
+      </p>
+      <div class="hero-ctas">
+        <a href="#projects" class="btn-primary">View My Work →</a>
+        <a href="#hire"     class="btn-outline">Hire Me</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-wrap">
+        <div class="avatar-ring">
+          <span class="orbit-dot"></span>
+          <span class="orbit-dot"></span>
+          <span class="orbit-dot"></span>
+          <div class="avatar-inner">
+            <img src="profile.jpg" alt="Sherlock — Developer" class="avatar-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+            <span class="avatar-fallback">🔍</span>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number" id="cnt1">0</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" id="cnt2">0</span>
+            <span class="stat-label">Clients</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" id="cnt3">0</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-text reveal">
+      <p class="section-label">About Me</p>
+      <h2 class="section-title">The detective<br>behind the code.</h2>
+      <p>Like my namesake, I approach every project with methodical precision —
+        analysing requirements, deducing the best solution, and executing
+        flawlessly. I specialise in building fast, beautiful, and scalable web
+        applications.</p>
+      <blockquote class="about-quote">
+        "When you have eliminated the impossible, whatever remains, however
+        improbable, must be the truth."
+      </blockquote>
+      <p>Based in India, I work with clients globally — from startups needing
+        their first landing page, to businesses requiring complex web
+        applications. Every pixel, every line of code, matters.</p>
+    </div>
+
+    <div class="skills-section reveal delay-1">
+      <p class="section-label">Skills</p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">⚛️</div>
+          <div class="skill-name">React / Next.js</div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="92"></div></div>
+          <span class="skill-pct">92%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🟨</div>
+          <div class="skill-name">JavaScript / TS</div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+          <span class="skill-pct">90%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🐍</div>
+          <div class="skill-name">Python</div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+          <span class="skill-pct">85%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <div class="skill-name">Node.js / Express</div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+          <span class="skill-pct">88%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🎨</div>
+          <div class="skill-name">CSS / Tailwind</div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="95"></div></div>
+          <span class="skill-pct">95%</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">☁️</div>
+          <div class="skill-name">MongoDB / SQL</div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+          <span class="skill-pct">80%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="projects">
+    <p class="section-label reveal">Selected Work</p>
+    <h2 class="section-title reveal">Cases I've solved.</h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal">
+        <div class="project-num">01</div>
+        <span class="project-tag">Full Stack</span>
+        <h3 class="project-title">E-Commerce Platform</h3>
+        <p class="project-desc">A fully featured online store with real-time inventory, payment integration, and an admin dashboard. 40% faster load times through SSR optimisation.</p>
+        <div class="project-links">
+          <a href="#" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/SherlockHolmes1210" class="project-link" target="_blank" rel="noopener">⌥ GitHub</a>
+        </div>
+        <div class="project-tech">
+          <span class="tech-pill">Next.js</span>
+          <span class="tech-pill">Stripe</span>
+          <span class="tech-pill">MongoDB</span>
+          <span class="tech-pill">Tailwind</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal delay-1">
+        <div class="project-num">02</div>
+        <span class="project-tag">Web App</span>
+        <h3 class="project-title">Task Management SaaS</h3>
+        <p class="project-desc">Collaborative project management tool with real-time updates, drag-and-drop, team roles, and analytics. Used by 500+ teams.</p>
+        <div class="project-links">
+          <a href="https://htmlpreview.github.io/?https://github.com/SherlockHolmes1210/Task-Flow/blob/main/index.html" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/SherlockHolmes1210/Task-Flow" class="project-link" target="_blank" rel="noopener">⌥ GitHub</a>
+        </div>
+        <div class="project-tech">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Socket.io</span>
+          <span class="tech-pill">PostgreSQL</span>
+          <span class="tech-pill">Docker</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal delay-2">
+        <div class="project-num">03</div>
+        <span class="project-tag">AI / ML</span>
+        <h3 class="project-title">AI Content Generator</h3>
+        <p class="project-desc">Intelligent content creation platform powered by language models. Generates SEO-optimised blog posts, ads, and social content in seconds.</p>
+        <div class="project-links">
+          <a href="https://htmlpreview.github.io/?https://github.com/SherlockHolmes1210/AI-Content-Generator/blob/main/index.html" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/SherlockHolmes1210/AI-Content-Generator" class="project-link" target="_blank" rel="noopener">⌥ GitHub</a>
+        </div>
+        <div class="project-tech">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">FastAPI</span>
+          <span class="tech-pill">OpenAI</span>
+          <span class="tech-pill">React</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal delay-1">
+        <div class="project-num">04</div>
+        <span class="project-tag">Portfolio</span>
+        <h3 class="project-title">Portfolio Builder</h3>
+        <p class="project-desc">A no-code portfolio generator for developers and designers. Customisable templates, custom domains, and one-click deploy to Vercel.</p>
+        <div class="project-links">
+          <a href="https://htmlpreview.github.io/?https://github.com/SherlockHolmes1210/Portfolio-Builder/blob/main/index.html" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/SherlockHolmes1210/Portfolio-Builder" class="project-link" target="_blank" rel="noopener">⌥ GitHub</a>
+        </div>
+        <div class="project-tech">
+          <span class="tech-pill">Next.js</span>
+          <span class="tech-pill">Prisma</span>
+          <span class="tech-pill">Vercel API</span>
+          <span class="tech-pill">Framer</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal delay-2">
+        <div class="project-num">05</div>
+        <span class="project-tag">Mobile</span>
+        <h3 class="project-title">Finance Tracker App</h3>
+        <p class="project-desc">Cross-platform mobile app for personal finance with bank sync, categorisation, monthly budgets, and spending insights.</p>
+        <div class="project-links">
+          <a href="http://htmlpreview.github.io/?https://github.com/SherlockHolmes1210/Finance-Tracker-App/blob/main/index.html" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/SherlockHolmes1210/Finance-Tracker-App" class="project-link" target="_blank" rel="noopener">⌥ GitHub</a>
+        </div>
+        <div class="project-tech">
+          <span class="tech-pill">React Native</span>
+          <span class="tech-pill">Expo</span>
+          <span class="tech-pill">Firebase</span>
+          <span class="tech-pill">Plaid</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal delay-3">
+        <div class="project-num">06</div>
+        <span class="project-tag">API</span>
+        <h3 class="project-title">REST API Boilerplate</h3>
+        <p class="project-desc">Production-ready Node.js REST API template with JWT auth, rate limiting, logging, tests, and CI/CD. 1.2k GitHub stars.</p>
+        <div class="project-links">
+          <a href="#" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/SherlockHolmes1210" class="project-link" target="_blank" rel="noopener">⌥ GitHub</a>
+        </div>
+        <div class="project-tech">
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">Express</span>
+          <span class="tech-pill">Jest</span>
+          <span class="tech-pill">Redis</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="hire">
+    <div class="hire-inner">
+      <div class="hire-badge reveal">Available for new projects</div>
+      <h2 class="hire-title reveal">Need a website?<br>Let's build it <em>affordably.</em></h2>
+      <p class="hire-desc reveal">
+        Professional websites don't have to cost a fortune. I deliver
+        high-quality, fast, and beautiful websites at prices that make sense
+        for freelancers, startups, and small businesses.
+      </p>
+
+      <div class="pricing-cards reveal">
+        <div class="price-card">
+          <p class="price-plan">Starter</p>
+          <div class="price-amount">₹8K</div>
+          <div class="price-period">One-time payment</div>
+          <ul class="price-features">
+            <li>Landing Page (1 Page)</li>
+            <li>Mobile Responsive</li>
+            <li>Contact Form</li>
+            <li>Basic SEO Setup</li>
+            <li>1 Revision Round</li>
+            <li>Delivered in 5 days</li>
+          </ul>
+          <a href="#contact" class="price-cta">Get Started</a>
+        </div>
+
+        <div class="price-card featured">
+          <p class="price-plan">Professional</p>
+          <div class="price-amount">₹25K</div>
+          <div class="price-period">One-time payment</div>
+          <ul class="price-features">
+            <li>Up to 5 Pages</li>
+            <li>Custom Animations</li>
+            <li>CMS Integration</li>
+            <li>Full SEO Optimisation</li>
+            <li>3 Revision Rounds</li>
+            <li>Delivered in 10 days</li>
+          </ul>
+          <a href="#contact" class="price-cta">Get Started</a>
+        </div>
+
+        <div class="price-card">
+          <p class="price-plan">Business</p>
+          <div class="price-amount">₹60K+</div>
+          <div class="price-period">Custom pricing</div>
+          <ul class="price-features">
+            <li>Full Web Application</li>
+            <li>Auth + Database</li>
+            <li>Payment Integration</li>
+            <li>Admin Dashboard</li>
+            <li>Unlimited Revisions</li>
+            <li>Timeline: as needed</li>
+          </ul>
+          <a href="#contact" class="price-cta">Let's Talk</a>
+        </div>
+      </div>
+
+      <p class="hire-note reveal">
+        💬 Not sure what you need?
+        <a href="#contact">Drop me a message</a> — first consultation is always free.
+      </p>
+    </div>
+  </section>
+
+
+  <section id="contact">
+    <div class="contact-left reveal">
+      <p class="section-label">Contact</p>
+      <h2 class="section-title">Let's solve your<br>next case together.</h2>
+
+      <div class="contact-item">
+        <div class="contact-icon">✉</div>
+        <div>
+          <p class="contact-label">Email</p>
+          <p class="contact-value">sherlock@dev.io</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div>
+          <p class="contact-label">Location</p>
+          <p class="contact-value">India · Available globally</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">⏱</div>
+        <div>
+          <p class="contact-label">Response Time</p>
+          <p class="contact-value">Within 24 hours</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🌐</div>
+        <div>
+          <p class="contact-label">GitHub</p>
+          <p class="contact-value">github.com/SherlockHolmes1210</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form reveal delay-1">
+      <div class="form-group">
+        <label class="form-label" for="name">Your Name</label>
+        <input id="name" type="text" class="form-input" placeholder="John Watson" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Email Address</label>
+        <input id="email" type="email" class="form-input" placeholder="john@example.com" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="project">Project Type</label>
+        <input id="project" type="text" class="form-input" placeholder="Website / Web App / Landing Page..." />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Tell me about your project</label>
+        <textarea id="message" class="form-textarea" placeholder="Describe your idea, budget, and timeline..."></textarea>
+      </div>
+      <button class="form-submit" id="formSubmit">Send Message →</button>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="footer-logo">S.Holmes</div>
+    <p class="footer-copy">© 2025 Sherlock Holmes. Built with obsession.</p>
+    <div class="social-links">
+      <a href="https://github.com/SherlockHolmes1210" class="social-link" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+      <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+      <a href="#" class="social-link" aria-label="Twitter / X">𝕏</a>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
